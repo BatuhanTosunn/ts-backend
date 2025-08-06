@@ -4,8 +4,6 @@ import { InjectRepository } from '@nestjs/typeorm';
 import { Repository } from 'typeorm';
 import { User } from '../entity/user.entity';
 import { DataSource } from 'typeorm';
-import { CreateUserDto } from '../dto/user.DTO';
-
 @Injectable()
 export class UserService {
 
